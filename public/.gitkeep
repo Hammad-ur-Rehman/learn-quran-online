@@ -1,0 +1,9 @@
+# This folder is for static assets like images, fonts, icons, etc.
+# Files in this folder are served from the root URL path.
+# 
+# Example: If you put an image at public/logo.png, you can reference it as:
+# <img src="/logo.png" alt="Logo" />
+# 
+# Or in Next.js Image component:
+# <Image src="/logo.png" alt="Logo" width={200} height={200} />
+
