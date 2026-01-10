@@ -20,7 +20,7 @@ export default function Home() {
                 Expert Teachers
               </h3>
               <p className="text-gray-600">
-                Learn from qualified and experienced Quran teachers who are native Arabic speakers
+                Learn from qualified and experienced Quran teachers fluent in English and Urdu
               </p>
             </div>
             <div className="text-center p-6 rounded-lg bg-primary-50 hover:shadow-lg transition duration-300">
@@ -56,7 +56,7 @@ export default function Home() {
                 Comprehensive Curriculum
               </h3>
               <p className="text-gray-600">
-                Structured courses covering Tajweed, Recitation, Memorization, and Tafseer
+                Structured courses covering Recitation and Memorization
               </p>
             </div>
             <div className="text-center p-6 rounded-lg bg-primary-50 hover:shadow-lg transition duration-300">

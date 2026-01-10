@@ -4,11 +4,11 @@ export default function Pricing() {
   const plans = [
     {
       name: "Basic Plan",
-      price: "$49",
+      price: "$55",
       period: "per month",
       features: [
-        "2 classes per week",
-        "30 minutes per session",
+        "5 classes per week",
+        "20 minutes per session",
         "Quran Reading Basics",
         "Email support",
         "Progress tracking",
@@ -17,11 +17,11 @@ export default function Pricing() {
     },
     {
       name: "Standard Plan",
-      price: "$79",
+      price: "$80",
       period: "per month",
       features: [
-        "3 classes per week",
-        "45 minutes per session",
+        "5 classes per week",
+        "35 minutes per session",
         "All Beginner Courses",
         "Priority support",
         "Progress tracking",
@@ -30,12 +30,12 @@ export default function Pricing() {
       popular: true,
     },
     {
-      name: "Premium Plan",
-      price: "$129",
+      name: "Premium Plan (Hifz)",
+      price: "$150",
       period: "per month",
       features: [
         "5 classes per week",
-        "60 minutes per session",
+        "45 minutes per session",
         "All Courses Access",
         "24/7 support",
         "Advanced progress tracking",

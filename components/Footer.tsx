@@ -11,7 +11,7 @@ export default function Footer() {
               <Image src="/quranacademy.jpg" alt="Quran Academy" width={300} height={300} className="h-24 w-auto rounded-md" />
             </Link>
             <p className="text-gray-400">
-              Learn the Holy Quran online with expert teachers from around the world.
+            Learn the Holy Quran online with an experienced teacher.
             </p>
           </div>
           <div>
@@ -33,6 +33,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/about" className="text-gray-400 hover:text-brand-gold transition duration-300">
+                  About Us
+                </Link>
+              </li>
+              <li>
                 <Link href="/contact" className="text-gray-400 hover:text-brand-gold transition duration-300">
                   Contact Us
                 </Link>
@@ -42,18 +47,17 @@ export default function Footer() {
           <div>
             <h4 className="text-lg font-semibold mb-4">Courses</h4>
             <ul className="space-y-2 text-gray-400">
-              <li>Quran Reading</li>
-              <li>Tajweed</li>
+              <li>Norani Qaida</li>
+              <li>Reading Quran</li>
               <li>Hifz (Memorization)</li>
-              <li>Tafseer</li>
-              <li>Arabic Language</li>
+              <li>Quran Recitation</li>
             </ul>
           </div>
           <div>
             <h4 className="text-lg font-semibold mb-4">Contact</h4>
             <ul className="space-y-2 text-gray-400 mb-4">
-              <li>Email: Daniyaal.siddiquii@hotmail.com</li>
-              <li>Phone: 923132719326</li>
+              <li>Email: daniyaal.siddiquii@gmail.com</li>
+              <li>Phone: +923132719326</li>
               <li>Available 24/7 Online</li>
             </ul>
             <div className="flex space-x-4 mt-4">

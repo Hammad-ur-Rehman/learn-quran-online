@@ -2,6 +2,16 @@
 
 import { useState } from "react";
 
+// TODO: Replace this with your actual Google Form URL for contact
+// See GOOGLE_FORM_SETUP.md for detailed instructions
+const GOOGLE_FORM_URL = "https://forms.gle/7FttfUJEccUKuj3r9";
+// Optional: If you want to pre-fill form fields, add entry IDs here (e.g., "entry.123456789")
+// You can have separate forms for contact and course enrollment, or use the same form
+const NAME_FIELD_ENTRY_ID = ""; // Leave empty if you don't want to pre-fill
+const EMAIL_FIELD_ENTRY_ID = ""; // Leave empty if you don't want to pre-fill
+const PHONE_FIELD_ENTRY_ID = ""; // Leave empty if you don't want to pre-fill
+const MESSAGE_FIELD_ENTRY_ID = ""; // Leave empty if you don't want to pre-fill
+
 export default function Contact() {
   const [formData, setFormData] = useState({
     name: "",
@@ -9,8 +19,6 @@ export default function Contact() {
     phone: "",
     message: "",
   });
-
-  const [submitted, setSubmitted] = useState(false);
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
@@ -23,13 +31,34 @@ export default function Contact() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Here you would typically send the form data to your backend
-    console.log("Form submitted:", formData);
-    setSubmitted(true);
-    setTimeout(() => {
-      setSubmitted(false);
-      setFormData({ name: "", email: "", phone: "", message: "" });
-    }, 3000);
+    
+    let formUrl = GOOGLE_FORM_URL;
+    const params: string[] = [];
+    
+    // Build URL with pre-filled values if entry IDs are provided
+    if (NAME_FIELD_ENTRY_ID && formData.name) {
+      params.push(`${NAME_FIELD_ENTRY_ID}=${encodeURIComponent(formData.name)}`);
+    }
+    if (EMAIL_FIELD_ENTRY_ID && formData.email) {
+      params.push(`${EMAIL_FIELD_ENTRY_ID}=${encodeURIComponent(formData.email)}`);
+    }
+    if (PHONE_FIELD_ENTRY_ID && formData.phone) {
+      params.push(`${PHONE_FIELD_ENTRY_ID}=${encodeURIComponent(formData.phone)}`);
+    }
+    if (MESSAGE_FIELD_ENTRY_ID && formData.message) {
+      params.push(`${MESSAGE_FIELD_ENTRY_ID}=${encodeURIComponent(formData.message)}`);
+    }
+    
+    // Add parameters to URL if any
+    if (params.length > 0) {
+      formUrl = `${GOOGLE_FORM_URL}?${params.join("&")}`;
+    }
+    
+    // Open Google Form in a new tab
+    window.open(formUrl, "_blank", "noopener,noreferrer");
+    
+    // Optional: Clear form after opening (you can comment this out if you want to keep the data)
+    setFormData({ name: "", email: "", phone: "", message: "" });
   };
 
   return (
@@ -50,11 +79,9 @@ export default function Contact() {
             <h2 className="text-2xl font-bold text-gray-900 mb-6">
               Send us a Message
             </h2>
-            {submitted && (
-              <div className="bg-primary-100 border border-primary-400 text-primary-700 px-4 py-3 rounded mb-6">
-                Thank you! Your message has been sent. We'll get back to you soon.
-              </div>
-            )}
+            <p className="text-gray-600 mb-6">
+              Fill out the form below and we'll redirect you to our contact form.
+            </p>
             <form onSubmit={handleSubmit} className="space-y-6">
               <div>
                 <label
@@ -131,7 +158,7 @@ export default function Contact() {
                 type="submit"
                 className="w-full bg-brand-gold hover:bg-primary-600 text-white px-6 py-3 rounded-lg font-semibold transition duration-300"
               >
-                Send Message
+                Submit & Open Contact Form
               </button>
             </form>
           </div>
@@ -147,15 +174,14 @@ export default function Contact() {
                   <div className="text-3xl mr-4">📧</div>
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">Email</h3>
-                    <p className="text-gray-600">Daniyaal.siddiquii@hotmail.com</p>
-                    <p className="text-gray-600">support@onlinequranacademy.com</p>
+                    <p className="text-gray-600">daniyaal.siddiquii@gmail.com</p>
                   </div>
                 </div>
                 <div className="flex items-start">
                   <div className="text-3xl mr-4">📱</div>
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">Phone</h3>
-                    <p className="text-gray-600">923132719326</p>
+                    <p className="text-gray-600">+923132719326</p>
                   </div>
                 </div>
                 <div className="flex items-start">

@@ -4,7 +4,7 @@ import Link from "next/link";
 
 // TODO: Replace this with your actual Google Form URL
 // See GOOGLE_FORM_SETUP.md for detailed instructions
-const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/YOUR_FORM_ID/viewform";
+const GOOGLE_FORM_URL = "https://forms.gle/7FttfUJEccUKuj3r9";
 // Optional: If you want to pre-fill the course name, add your entry ID here (e.g., "entry.123456789")
 const COURSE_FIELD_ENTRY_ID = ""; // Leave empty if you don't want to pre-fill
 
@@ -22,19 +22,19 @@ export default function Courses() {
   const courses = [
     {
       id: 1,
-      title: "Quran Reading Basics",
-      description: "Learn the fundamentals of reading the Quran with proper pronunciation and Arabic letters.",
+      title: "Norani Qaida",
+      description: "Master the Arabic alphabet, pronunciation, and basic reading skills with our comprehensive Qaida course designed for beginners.",
       duration: "3 months",
       level: "Beginner",
       price: "$49/month",
     },
     {
       id: 2,
-      title: "Tajweed Course",
-      description: "Master the rules of Tajweed to recite the Quran beautifully and correctly.",
+      title: "Reading Quran",
+      description: "Learn to read the Holy Quran fluently with proper pronunciation and articulation after mastering the basics.",
       duration: "6 months",
-      level: "Intermediate",
-      price: "$69/month",
+      level: "Beginner",
+      price: "$59/month",
     },
     {
       id: 3,
@@ -46,22 +46,6 @@ export default function Courses() {
     },
     {
       id: 4,
-      title: "Tafseer Course",
-      description: "Deep dive into the meanings and interpretations of the Quranic verses.",
-      duration: "1 year",
-      level: "Intermediate",
-      price: "$79/month",
-    },
-    {
-      id: 5,
-      title: "Arabic Language for Quran",
-      description: "Learn Arabic language to better understand the Quran and its meanings.",
-      duration: "1 year",
-      level: "Beginner",
-      price: "$59/month",
-    },
-    {
-      id: 6,
       title: "Quran Recitation (Qirat)",
       description: "Learn different styles of Quranic recitation from various Qaris.",
       duration: "6 months",
